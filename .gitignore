@@ -9,7 +9,7 @@ build/
 .env.*
 backend-python/.env
 backend-node/.env
-
+backend-python/.venv
 # Python cache
 __pycache__/
 *.pyc
@@ -28,3 +28,5 @@ Disclosure Checklists CSV Output/
 # OS
 .DS_Store
 
+frontend/node_modules
+frontend/dist
