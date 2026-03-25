@@ -1,0 +1,30 @@
+# Node / frontend
+node_modules/
+dist/
+build/
+.vite/
+
+# Backend env + secrets
+.env
+.env.*
+backend-python/.env
+backend-node/.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploads / temp
+tmp_upload_*.*
+uploads/
+
+# Generated checklist CSVs
+Disclosure Checklists CSV Output/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+

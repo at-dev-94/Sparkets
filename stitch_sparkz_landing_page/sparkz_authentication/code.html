@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sparkz - Login &amp; Sign Up</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1313ec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101022",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex items-center justify-center p-4 lg:p-0">
+<div class="flex w-full max-w-[1100px] h-full lg:h-[720px] bg-white dark:bg-slate-900 rounded-xl shadow-2xl overflow-hidden border border-slate-200 dark:border-slate-800">
+<div class="hidden lg:flex lg:w-1/2 relative bg-primary items-center justify-center overflow-hidden">
+<div class="absolute inset-0 opacity-20">
+<div class="absolute top-[-10%] left-[-10%] w-[120%] h-[120%] bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 p-12 text-white">
+<div class="flex items-center gap-2 mb-8">
+<div class="size-10 bg-white rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl font-bold">bolt</span>
+</div>
+<h2 class="text-2xl font-black tracking-tight">Sparkz</h2>
+</div>
+<h1 class="text-4xl font-extrabold leading-tight mb-6">
+                    Automated Compliance <br/>made simple.
+                </h1>
+<p class="text-lg text-white/80 font-normal mb-10 max-w-md">
+                    Stay ahead of regulatory changes with AI-driven monitoring and automated reporting tools built for modern teams.
+                </p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="size-10 rounded-full bg-white/10 flex items-center justify-center border border-white/20">
+<span class="material-symbols-outlined text-white">security</span>
+</div>
+<span class="font-medium">Enterprise-grade security standards</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="size-10 rounded-full bg-white/10 flex items-center justify-center border border-white/20">
+<span class="material-symbols-outlined text-white">sync_alt</span>
+</div>
+<span class="font-medium">Real-time regulatory syncing</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="size-10 rounded-full bg-white/10 flex items-center justify-center border border-white/20">
+<span class="material-symbols-outlined text-white">analytics</span>
+</div>
+<span class="font-medium">Automated audit-ready reports</span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 right-0 p-8 opacity-10">
+<span class="material-symbols-outlined text-[200px]">verified_user</span>
+</div>
+</div>
+<div class="w-full lg:w-1/2 flex flex-col p-8 md:p-16 overflow-y-auto">
+<div class="lg:hidden flex items-center gap-2 mb-10">
+<span class="material-symbols-outlined text-primary text-3xl font-bold">bolt</span>
+<h2 class="text-xl font-bold tracking-tight">Sparkz</h2>
+</div>
+<div class="mb-8">
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2">Get Started</h3>
+<p class="text-slate-500 dark:text-slate-400">Join thousands of companies automating their compliance workflow.</p>
+</div>
+<div class="flex p-1 bg-slate-100 dark:bg-slate-800 rounded-lg mb-8">
+<button class="flex-1 py-2 text-sm font-semibold rounded-md bg-white dark:bg-slate-700 shadow-sm text-slate-900 dark:text-white transition-all">
+                    Sign In
+                </button>
+<button class="flex-1 py-2 text-sm font-semibold text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all">
+                    Create Account
+                </button>
+</div>
+<form class="space-y-5">
+<div>
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Email Address</label>
+<input class="w-full px-4 py-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-slate-400" placeholder="name@company.com" type="email"/>
+</div>
+<div>
+<div class="flex justify-between items-center mb-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300">Password</label>
+<a class="text-xs font-semibold text-primary hover:underline" href="#">Forgot password?</a>
+</div>
+<div class="relative">
+<input class="w-full px-4 py-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-slate-400" placeholder="Enter your password" type="password"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600" type="button">
+<span class="material-symbols-outlined text-xl">visibility</span>
+</button>
+</div>
+</div>
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-3.5 rounded-lg shadow-lg shadow-primary/20 transition-all flex items-center justify-center gap-2" type="submit">
+                    Sign In to Dashboard
+                </button>
+</form>
+<div class="relative my-8">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-slate-200 dark:border-slate-700"></div>
+</div>
+<div class="relative flex justify-center text-sm">
+<span class="px-4 bg-white dark:bg-slate-900 text-slate-500 font-medium uppercase tracking-wider text-[10px]">Or continue with</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-2 px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-all">
+<img alt="Google" class="w-5 h-5" data-alt="Google logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCizYfRWhqZ3bnfXgJgUmlEb55ozMTlRpD4UhM6nx12z6mbn8DzH3Cr74Xc4jIFfHjp2O0hdVDC-o1exa65Ymn9haAUkOJhh_KX-ro7bv3IzlGeVUO1Rj6kpi0Wig4svn2fcEkE5IMARF8ryzChCMNjBolPjjjcEBaAwJp1WrFbgzKZSETWkj3ARaR1Q38INPs1SnAtgAoC7GDflJuHDa1ORp9Fm4kROecZJoyhOLLHsKrh-jvmhHWy3hIBWHeueRtHhiQMQgkcxUG8"/>
+<span class="text-sm font-semibold text-slate-700 dark:text-slate-300">Google</span>
+</button>
+<button class="flex items-center justify-center gap-2 px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-all">
+<img alt="Microsoft" class="w-5 h-5" data-alt="Microsoft logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjmYT-AyN7J-JxdtqYQEQkFLqk_F4B2CvBuXXI7WuuxuccfWPNnrjKqn1uNU7uNAPt9MdHF1yu0IeFIMGkkIJEr9QVPH6bA126opUpHqp_Tj0Y6Q2GV7c5JBQqgMp885caCxTORBQhI3kgOKo8Js1XdoSJ8Azhk7ZZUyeyXcXR_SQ_4drzclRZ3msfN-wNb8aNNMZpfFRlbaiE8Xvm4fU7WUMIHGnkLh4ZEvGZf_3CPJoQ4z3Qpx3MAZ9UVHSJfh0k6PvXg6VRdafa"/>
+<span class="text-sm font-semibold text-slate-700 dark:text-slate-300">Microsoft</span>
+</button>
+</div>
+<p class="mt-auto pt-10 text-center text-xs text-slate-500 dark:text-slate-400">
+                By signing in, you agree to our 
+                <a class="text-primary font-semibold hover:underline" href="#">Terms of Service</a> and 
+                <a class="text-primary font-semibold hover:underline" href="#">Privacy Policy</a>.
+            </p>
+</div>
+</div>
+</body></html>

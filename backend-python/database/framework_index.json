@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-03-24T18:55:22.289247+00:00",
+  "sourceFolder": "D:\\Creater\\developing\\Sparkz Disclosure Checklist Requirements\\Disclosure Checklists",
+  "frameworks": [
+    "IFRS",
+    "FRS102",
+    "FRS102(1A)",
+    "FRS105"
+  ],
+  "generatedFiles": [
+    "ifrs.json",
+    "frs102.json",
+    "frs102_1a.json",
+    "frs105.json"
+  ],
+  "missingSourceFiles": [],
+  "fileClassification": {
+    "IFRS": [
+      "IFRS_DC_2025.xlsx",
+      "Listed_Co_DC_2025.xlsx"
+    ],
+    "FRS102": [
+      "Charities_FRS102_DC_2025.xlsx",
+      "LLP_FRS102_DC_2025.xlsx",
+      "Private_Co_FRS102_2025.xlsx"
+    ],
+    "FRS102(1A)": [
+      "FRS1021A_DC_2025.xlsx"
+    ],
+    "FRS105": [
+      "FRS105_DC_2025.xlsx"
+    ]
+  }
+}

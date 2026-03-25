@@ -1,0 +1,1891 @@
+{
+  "framework": "FRS105",
+  "generatedAt": "2026-03-24T18:55:22.112091+00:00",
+  "sourceFolder": "D:\\Creater\\developing\\Sparkz Disclosure Checklist Requirements\\Disclosure Checklists",
+  "workbooks": [
+    {
+      "fileName": "FRS105_DC_2025.xlsx",
+      "sheets": [
+        {
+          "name": "Micro FS",
+          "maxRow": 25,
+          "maxColumn": 9,
+          "rows": [
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Client name:",
+              null,
+              null,
+              null,
+              null,
+              "File number:",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Period end:",
+              null,
+              null,
+              "Prepared by: ",
+              null,
+              "Date: ",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              "Reviewed by: ",
+              null,
+              "Date: ",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "MICRO ENTITY ACCOUNTS \nDISCLOSURE CHECKLIST",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "For use where the entity, whether or not it is exempt from audit, is entitled to and chooses to prepare micro entity accounts in accordance with FRS 105 The Financial Reporting Standard applicable to the Micro-entities Regime. The link below provides guidance and interactive decision trees to help determine entity sizes.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Qualifying for the small and micro regimes ",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "The accounts must where applicable include the minimum accounting items for a micro company set out in the legislation in order for those accounts to be presumed to give a true and fair view.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "This checklist is applicable to periods beginning on or after 1 January 2025. \n\nPlease note that specific requirements for the Republic of Ireland have not been included in this checklist. This checklist covers UK entities only.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "This checklist includes disclosures that apply to companies and LLPs. Those disclosures that only apply to companies are marked with a 'C' and those that only apply to LLPs with a 'L'. ",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "This checklist assumes that exemption from audit is claimed and the accounts are therefore unaudited. This should generally be the case, given micro-entity accounts are presumed in law to give a true and fair view if the Micro-Entity Regulations are complied with, which is not a fair presentation framework as defined by the ISAs.  If such accounts are audited, please refer to ISA (UK) 210 (Revised June 2016) (Updated May 2022), paragraphs A38-1 and A38-2 regarding appropriate amendments to the audit report.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "INTRODUCTION ",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Each question should be considered in the light of the current period and the immediately preceding period. Where the answer is ‘Yes’ for either or both of the two periods, comparative figures need to be given as well as those for the current period. Where the answer is ‘No’ for both periods, it is unnecessary to disclose anything.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Legislation source references are to:\n  s = section numbers in the Companies Act 2006;\n  R-C = schedule numbers in SI 2008/409 The Small Companies and Groups (Accounts and Directors' Report) Regulations 2008, as amended by both SI 2013/3008 The Small Companies (Micro-Entities' Accounts) Regulations 2013 and by SI 2015/980 The Companies, Partnerships and Groups (Accounts and Reports) Regulations 2015; and\n  R-L = schedule numbers in SI 2008/1912 The Small Limited Liability Partnerships (Accounts) Regulation 2008, as amended by SI 2016/575 The Limited Liability Partnerships, Partnerships and Groups (Accounts and Audit) Regulations 2016.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "FRS 105 source references refer to The Financial Reporting Standard applicable to the Micro-entities Regime (2022).",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "name": "Micro DC",
+          "maxRow": 159,
+          "maxColumn": 8,
+          "rows": [
+            [
+              "Client name:",
+              "='Micro FS'!B5",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Year-end:",
+              "='Micro FS'!B7",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "File number:",
+              "='Micro FS'!G5",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              "Reference / commentary link",
+              "Y, N, N/A",
+              "C\nL",
+              null,
+              null,
+              null
+            ],
+            [
+              "Further Guidance 'Contents of a Complete Set of Financial Statements'",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              1,
+              "General",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              1.01,
+              "The accounts must state:",
+              "s396(A1)\nFRS 105-3.13, 3.13A\n",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(a) the part of the United Kingdom in which the micro-entity is registered;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(b) the micro-entity’s registered number;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(c) whether the micro-entity is a public or private company and whether it is limited by shares or guarantee;",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(d) the address of the micro-entity’s registered office; ",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(e) where appropriate, the fact that the micro-entity is being wound up;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(f) the name of the reporting entity and any change in its name since the end of the preceding reporting period;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(g) the date of the end of the reporting period and the period covered by the financial statements;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(h) the presentation currency; and",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(i) the level of rounding, if any, used in presenting amounts in the financial statements.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              1.02,
+              "A complete set of financial statements of a micro-entity shall include the following:",
+              "FRS 105-3.9",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(a) a statement of financial position as at the reporting date with notes included at the foot of the statements; and",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(b) an income statement for the reporting period. ",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "A micro-entity may use titles for the financial statements other than those used in FRS 105 as long as they are not misleading. ",
+              "FRS 105-3.12",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "[Guidance]' Table of Equivalence for Company Law terminology'",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "\nPer the above, the standard allows for the usage of other terminology with reference to the core financial statements as long as it is clear what is meant. The standard also includes a table of equivalence between company law terms which may be more familiar to users of the accounts (such as \"balance sheet\" or \"profit and loss account\") and the wording used by the standard which may assist preparers or reviewers of the accounts. ",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Further Guidance 'Statement of Financial Position'",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              2,
+              "Formats ",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              2.01,
+              "Prepare accounts in accordance with the prescribed format headings as set out below:",
+              "R-C Sch 1.9A Section C, R-L Sch 1.9A Section C, \nFRS 105-4.3, 5.3",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(a) Statement of financial position format 1.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Called up share capital not paid;",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Fixed assets;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Current assets;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Prepayments and accrued income;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Creditors: amounts falling due within one year;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Net current assets / (liabilities);",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Total assets less current liabilities;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Creditors: amounts falling due after more than one year;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Provisions for liabilities;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Accruals and deferred income;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Capital and reserves.",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Loans and other debt due to members",
+              null,
+              null,
+              "L",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Members' other interests",
+              null,
+              null,
+              "L",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(b) Statement of financial position format 2.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Assets",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Called up share capital not paid;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Fixed assets;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Current assets;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Prepayments and accrued income;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Capital, Reserves and Liabilities",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Capital and reserves.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Provisions for liabilities;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Creditors",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Amounts falling due within one year",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Amounts falling due after one year",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Accruals and deferred income;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "[Guidance] Income Statement",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(c) Income Statement.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Turnover;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Other income;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Cost of raw materials and consumables;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Staff costs;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Depreciation and other amounts written off assets;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Other charges;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Tax;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Profit or loss.",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Profit or loss for the financial year before members' remuneration and profit shares",
+              null,
+              null,
+              "L",
+              null,
+              null,
+              null
+            ],
+            [
+              2.02,
+              "In respect of every item shown in the entity’s financial statements the corresponding amount for the accounting period immediately preceding that to which the financial statements relate shall also be shown. ",
+              "R-C Sch 1.7(1), R-L Sch 1.7(1), \nFRS 105-3.7",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              2.03,
+              "Where a corresponding amount is not comparable with the amount to be shown for the item in question in respect of the accounting period to which the balance sheet or profit and loss account relate: ",
+              "R-C Sch 1.7(2), R-L 1.7(2),\nFRS 105-3.6",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(a) the former amount shall be adjusted; and",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(b) particulars of the adjustment and the reasons for it shall be disclosed in a note to the financial statements.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Further Guidance 'Directors' Report'",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              3,
+              "Directors’ report",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "There is no requirement for a company qualifying as a micro-entity to prepare a Directors' report and therefore a disclosure checklist is not included in this product. \n\nIf a Directors' report is prepared then the checklist for small companies (Navigate UK GAAP Accounting FRS 102 1A disclosure checklist) should be used for guidance.",
+              "s415(1)(A)",
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              4,
+              "Accountant's reports ",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Accountant's reports on the compilation of financial statements",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "The wording below is based on TECH 07/16 issued by the ICAEW. The requirements for ACCA firms are similar except that Factsheet 163 refers to the ACCA rather than the ICAEW, the ACCA ethical and other professional requirements which are detailed at accaglobal.com/rulebook, and the final paragraph states the firm has not been instructed to carry out an audit or a review of the accounts.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              4.01,
+              "Does the accountant’s report on the financial statements of the micro-entity include:",
+              "TECH 07/16 AAF",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(a) a title identifying the persons to whom the report is addressed (usually the Board of Directors/Members) and including the words ‘Chartered Accountant’s /Accountants’ Report to.............';",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(b) a statement that, in order to assist the directors/members to fulfil their duties under the Companies Act 2006, the accountants have prepared for the directors'/members' approval the financial statements which comprise [either: state the primary financial statements such as the Profit and Loss Account and the Balance Sheet] [ or: as set out on pages x-x] from the company's/LLP's accounting records and information and explanations supplied by the client;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(c) a statement that the accountant is a practising member/ member firm of the Institute of Chartered Accountants in England and Wales and is subject to its ethical and other professional requirements which are detailed at icaew.com/membershandbook;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(d) Optional paragraph. A statement that the report is made to the Company’s Board of Directors/Members as a body in accordance with the terms of engagement. An explanation as to the work carried out being in accordance with the requirements of ICAEW guidance and the purpose of the work and that, to the fullest extent permitted by law, no responsibility will be accepted for the work or the report to anyone other than the Company/LLP and the Company’s Board of Directors/Members, as a body;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(e) Optional paragraph. A statement that the directors/members have acknowledged their duty to ensure that the company has kept adequate accounting records and to prepare statutory accounts that give a true and fair view of the assets, liabilities, financial position and profit or loss of the company/LLP and that they consider that the company/LLP is exempt from the statutory audit requirement for the year;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(f) Optional paragraph. A statement that the accountants have not been instructed to carry out an audit or a review of the accounts of the company/LLP and that for this reason, they have not verified the accuracy or completeness of the accounting records or information and explanations given to them and they do not, therefore, express any opinion on the statutory accounts;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(g) the name and signature of the accountant and any appropriate designation (but not ‘Registered Auditor’/ 'Statutory Auditor'), and",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(h) the date of the report.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              4.02,
+              "Do the financial statements contain a reference to the fact that they are unaudited either on the front cover or on each page of the financial statements?",
+              "TECH 07/16 AAF",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Further Guidance 'Notes to the Financial Statements'",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              5,
+              "Directors' advances, credits and guarantees",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              5.01,
+              "Details of advances and credits granted by a micro-entity to its directors and guarantees of any kind entered into by a micro-entity on behalf of its directors must be shown in the notes to the financial statements.",
+              "s472(1A)",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(a) The details required of an advance or credit are:-",
+              "s413(1)(a)\ns413(3)\nFRS 105-6A.3",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "   (i) its amount;",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "   (ii) an indication of the interest rate;",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "   (iii) its main conditions; ",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "   (iv) any amounts repaid;",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "   (v) any amounts written off, and",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "   (iv) any amounts waived.",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(b) also disclose in the notes:",
+              "s413(5)\nFRS 105-6A.3",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "   (i) the total of amounts stated in (a)(i)",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "   (ii) the total of amounts stated in (a)(iv)",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "   (ii) the total of amounts stated in (a)(v)",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "   (ii) the total of amounts stated in (a)(vi)",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(c) guarantees of any kind entered into by the company on behalf of its directors, must be shown in the notes to its individual accounts. For each guarantee disclose:-",
+              "s413(1)(b)\ns413(4)\nFRS 105-6A.3",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(i) its main terms;",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(ii) the amount of the maximum liability that may be incurred by the micro-entity; and",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(iii) any amount paid and any liability incurred by the micro-entity for the purpose of fulfilling the guarantee (including any loss incurred by reason of enforcement of the guarantee).",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(d) also disclose in the notes:",
+              "s413(5)\nFRS 105-6A.3",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(i) the total of amounts stated in (c)(ii)",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(ii) the total of amounts stated in (c)(iii)",
+              null,
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Note 1. The disclosure required re (a) and (c) is in respect of each advance or credit granted or guarantee. There is limited guidance where there are numerous transactions with a director during the year in the form of a director's current account. Where disclosure of such information is given in an aggregated or summarised form, this fact will need to be disclosed.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Note 2. s413 does not require disclosure of the name of the director to whom an advance is made or credit granted. ",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Further Guidance 'Notes to the Financial Statements'",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              6,
+              "Other disclosures",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              6.01,
+              "Disclose, in a note at the foot of the balance sheet, the total amount of each of the following that are not included in the balance sheet:",
+              "R-C Sch 1.57(1), R-L Sch 1.55(1),\nFRS 105-6A.4, 9.28, 11.9, 12.28, 13.17, 14.3, 15.17, 15.33, 16.19, 23.22, 27.5",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(a) financial commitments;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(b) guarantees; ",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(c) contingencies",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              6.02,
+              "For any of the following that are not included in the balance sheet, disclose, at the foot of the balance sheet, an indication of the nature and form of any valuable security given by the company for each class of the following:",
+              "R-C Sch 1.57(2), R-L Sch 1.55(2),   \nFRS 105-6A.5, 9.28, 10.22, 12.28, 13.17, 27.5                                                              \n",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(a) financial commitments;",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(b) guarantees; ",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(c) contingencies",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              6.03,
+              "Disclose, at the foot of the balance sheet, the total amount of any financial commitments included above concerning pensions, in particular, when a micro entity participates in a defined benefit multi-employer plan, include a description of the extent to which it can be liable to the plan for other entities' obligations under the terms and conditions of the multi-employer plan.",
+              "R-C Sch 1.57(3), R-L Sch 1.55(3),  \nFRS 105-6A.4, 23.22                                                                                                  ",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              6.04,
+              "Disclose separately, at the foot of the balance sheet, the total amount of any financial commitments included above which are undertaken on behalf of or for the benefit of:",
+              "R-C Sch 1.57(4), R-L Sch 1.55(4),  \nFRS 105-6A.4                                                                                                 ",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(a) any parent undertaking, fellow subsidiary undertaking or any subsidiary undertaking of the micro-entity, or",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(b) any undertaking in which the micro entity has a participating interest.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              6.05,
+              "Disclose the average number of persons employed by the micro-entity in the reporting period.",
+              "s411(1), FRS 105-6A.2",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              6.06,
+              "If the entity is or has been party to arrangements that are not reflected in its statement of financial position and at the reporting date the risks or benefits arising from those arrangements are material, the nature and business purpose of the arrangements must be given in the notes to the financial statements to the extent necessary for enabling the financial position of the micro-entity to be assessed.",
+              "s410A, FRS 105-6A.1",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              6.07,
+              "An entity shall disclose on the balance sheet:",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(a) the date when the financial statements were approved by the board of directors/all the members; and\n\nNB. Though not required by legislation or FRS 105, it is considered best practice.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(b) the name of the director/designated member who signed on behalf of the board and, if a copy of the accounts is sent to Companies House, that copy must include the signature of that director/designated member (unless submitted electronically).",
+              "s414(1),(2), s444(6)\n",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              6.08,
+              "The statement of financial position must contain, in a prominent position above the signature of the directors/members, a statement that the financial statements are prepared in accordance with the micro-entity provisions of the Companies Act 2006 or, for LLPs, Regulation 12 of the Limited Liability Partnerships (Accounts and Audit) (Application of Companies Act 2006) Regulations 2008 (SI 2008/1911).",
+              "s414(3)\nFRS 105-3.14",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              6.09,
+              "If the entity is taking advantage of the exemption from an audit available under s477 (small companies/LLPs) or s480 (dormant companies/LLPs), the balance sheet must contain a statement by the directors/members, above the director's/designated member's signature to the effect that, for the year in question:",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(a) the entity was entitled to exemption from audit under s477 (or s480 as appropriate);",
+              "s475(2)                                                                   ",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(b) the members have not required the company to obtain an audit of its accounts for the year in accordance with s476; and",
+              "s475(3)(a)                                                                     ",
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(c) the directors acknowledge their responsibilities for complying with the requirements of the Companies Act 2006 with respect to accounting records and the preparation of accounts.",
+              "s475(3)(b)                                                                     ",
+              null,
+              "C",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(d) the designated members acknowledge their responsibilities for complying with the requirements of the Companies Act 2006 (as applied to limited liability partnerships by the Limited Liability Partnerships (Accounts and Audit) (Application of Companies Act 2006) Regulations 2008, with respect to accounting records and the preparation of accounts.",
+              null,
+              null,
+              "L",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Note. The requirements for accounting records  and preparation of accounts are set out in s.386 and ss.393-414 respectively. However, there is no requirement to elaborate on these requirements or refer to the section numbers in the balance sheet statement.\n\nThe wording in (a) to (d) above follows the Companies House suggested wording.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              6.1,
+              "If the micro-entity includes additional information in the notes to the financial statements to the micro-entity minimum accounting items, include the disclosure required by Section 1A Small Entities of FRS 102 that relates to that information ",
+              "FRS 105-1.3 & 6.1",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "(see the Navigate UK GAAP Accounting FRS 102 1A disclosure checklist).",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              6.11,
+              "If the entity has opted to take advantage of some or all of the Companies House filing exemptions as permitted by the Companies Act 2006 s.444 (sometimes referred to as 'filleted' accounts), complete Navigate UK GAAP Accounting Small Company FRS 102 1A Filleted disclosure checklist.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "[Guidance]\nThe Economic Crime and Corporate Transparency Act 2023 (ECCTA 2023) was enacted on 26 October 2023. Through this, the UK Government is reforming how companies report to Companies House and what information they report upon.\n\nA key change is that small and micro companies will no longer have the option to prepare and file abridged or filleted financial statements, streamlining the types of financial statements filed at Companies House.\n\nThis change is anticipated to be coming into effect post 1 April 2027, and from this date micro entities will be required to file a copy of balance sheet, auditor’s report (unless exempt) and profit and loss account. A 21 months transition period will be provided to the companies before the option to file abridged or filleted accounts filing option is removed.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

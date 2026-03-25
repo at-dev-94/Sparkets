@@ -1,0 +1,114 @@
+## Development Request
+
+We are seeking a developer to help complete the MVP of the **Sparkz** application under the following strict constraints:
+
+- **Timeline:** 7 days
+- **Budget:** **$1,000**
+- These constraints are **non-negotiable**.
+
+The objective is to deliver a **functional MVP focused on disclosure checklist automation**, prioritising the core AI workflow rather than a polished UI.
+
+## Technical Stack
+
+The application architecture is already partially implemented, and the developer will be expected to work within the existing structure.
+
+### Frontend
+
+The frontend should be built using:
+
+- **Next.js** or **React (TypeScript)**
+
+We initially started building the frontend using **Base44**. If you are not particularly strong in frontend development, you may continue building using **our Base44 account**, as the majority of the work required is backend and AI-related.
+
+### Backend
+
+The backend can be implemented using:
+
+- **Python**, or
+- **Node.js**
+
+However:
+
+- We already have an **initial backend implemented** that you will be expected to work with.
+- The **Python environment is critical** because it powers the **data and AI engine** of the application.
+- The **Node.js layer mainly acts as a familiar API server** and orchestration layer.
+
+---
+
+## Data Protection Requirements
+
+The platform **must be GDPR compliant**.
+
+This is particularly important because the application processes financial statements uploaded by users. The system must ensure that **personally identifiable information (PII) is not shared with external AI providers**.
+
+Therefore, before any AI processing occurs, the system must:
+
+- **Detect and remove or anonymise personally identifiable information**
+- **Preserve the semantic meaning of the text** so that disclosure detection still functions correctly
+
+This preprocessing step must occur **before any AI interaction with external models**.
+
+## Core Technical Features
+
+There are **two critical technical capabilities** that the MVP must support.
+
+### 1. PII Redaction Before AI Processing
+
+The system must scan uploaded documents and remove or anonymise:
+
+- Names
+- Email addresses
+- Phone numbers
+- Personal identifiers
+- Any other sensitive personal information
+
+This must be done **while preserving the original meaning of the financial text** so that downstream AI analysis remains accurate.
+
+This step ensures **no personal data is exposed to third-party AI systems**, supporting GDPR compliance.
+
+### 2. Disclosure Detection Engine
+
+The core functionality of Sparkz is the ability to:
+
+- Scan uploaded financial statements
+- Identify whether required disclosures are present
+- Link checklist items to supporting evidence in the document
+
+The recommended approach is a **Retrieval Augmented Generation (RAG) architecture**, which will likely require:
+
+- **Document chunking**
+- **Embedding generation**
+- **Vector database for semantic search**
+- **AI agents or LLM prompts to evaluate disclosure compliance**
+
+The system should be able to:
+
+1. Break uploaded financial statements into chunks
+2. Store embeddings in a vector database
+3. Retrieve relevant document sections for each disclosure requirement
+4. Evaluate whether the disclosure is **missing, partially met, or fully met**
+
+## Implementation Expectations
+
+The developer should have experience with:
+
+- **Python AI tooling (LangChain, LlamaIndex, or similar)**
+- **Vector databases (pgvector, Pinecone, Weaviate, etc.)**
+- **RAG pipelines**
+- **PDF document processing**
+- **GDPR-compliant data handling**
+
+The focus should be on delivering a **working AI pipeline for disclosure detection**, rather than building a fully polished user interface.
+
+# Core Product Purpose
+
+Sparkz allows accountants to **upload financial statements and automatically generate a disclosure checklist** for a selected accounting framework (e.g. IFRS, FRS 102).
+
+The platform analyses the document and determines whether required disclosures are:
+
+- Missing
+- Partially met
+- Fully met
+
+The user can then **review the checklist and export it as a report**.
+

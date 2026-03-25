@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1313ec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101022",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[640px] flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 px-6 py-4 bg-white dark:bg-slate-900 rounded-t-xl">
+<div class="flex items-center gap-3">
+<div class="size-8 flex items-center justify-center bg-primary text-white rounded-lg">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight">Sparkz AI</h2>
+</div>
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</header>
+<main class="bg-white dark:bg-slate-900 p-6 md:p-10 rounded-b-xl shadow-sm">
+<div class="flex flex-col items-center mb-8">
+<div class="mb-4 text-primary bg-primary/10 p-4 rounded-full">
+<span class="material-symbols-outlined !text-4xl">analytics</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 tracking-tight text-2xl md:text-3xl font-bold leading-tight text-center">Analyzing Your Document</h2>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal leading-normal mt-2 text-center max-w-md">Our AI is extracting insights and detecting disclosures from your legal documentation.</p>
+</div>
+<div class="flex flex-col gap-4 p-6 bg-slate-50 dark:bg-slate-800/50 rounded-xl mb-8 border border-slate-100 dark:border-slate-800">
+<div class="flex gap-6 justify-between items-end">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold uppercase tracking-wider">Overall Progress</p>
+<p class="text-primary text-2xl font-bold leading-none">75%</p>
+</div>
+<div class="h-3 w-full rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 75%;"></div>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium flex items-center gap-2">
+<span class="material-symbols-outlined !text-sm">info</span>
+                                Almost there... Finalizing disclosure checks.
+                            </p>
+</div>
+<div class="flex flex-col gap-4">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight mb-2">Analysis Steps</h3>
+<div class="space-y-3">
+<div class="flex items-center gap-4 p-4 rounded-lg bg-emerald-50 dark:bg-emerald-950/20 border border-emerald-100 dark:border-emerald-900/30">
+<div class="flex h-6 w-6 items-center justify-center rounded-full bg-emerald-500 text-white">
+<span class="material-symbols-outlined !text-sm">check</span>
+</div>
+<div class="flex-1">
+<p class="text-emerald-900 dark:text-emerald-400 text-sm font-semibold">Document ingestion</p>
+<p class="text-emerald-700/70 dark:text-emerald-500/70 text-xs">Completed successfully</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-lg bg-emerald-50 dark:bg-emerald-950/20 border border-emerald-100 dark:border-emerald-900/30">
+<div class="flex h-6 w-6 items-center justify-center rounded-full bg-emerald-500 text-white">
+<span class="material-symbols-outlined !text-sm">check</span>
+</div>
+<div class="flex-1">
+<p class="text-emerald-900 dark:text-emerald-400 text-sm font-semibold">Section extraction</p>
+<p class="text-emerald-700/70 dark:text-emerald-500/70 text-xs">Completed successfully</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-lg bg-primary/5 dark:bg-primary/10 border border-primary/20">
+<div class="flex h-6 w-6 items-center justify-center rounded-full bg-primary text-white animate-pulse">
+<span class="material-symbols-outlined !text-sm">sync</span>
+</div>
+<div class="flex-1">
+<p class="text-primary text-sm font-semibold">Disclosure detection</p>
+<p class="text-primary/70 dark:text-primary/50 text-xs">In progress</p></div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 opacity-60">
+<div class="flex h-6 w-6 items-center justify-center rounded-full bg-slate-300 dark:bg-slate-700 text-slate-500">
+<span class="material-symbols-outlined !text-sm">hourglass_empty</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-600 dark:text-slate-400 text-sm font-semibold">Checklist generation</p>
+<p class="text-slate-400 dark:text-slate-500 text-xs">Waiting for previous steps</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-10 flex justify-center">
+<div class="flex items-center gap-2 text-slate-400 dark:text-slate-500 text-sm italic">
+<span class="material-symbols-outlined !text-base">lock</span>
+                                Your document is encrypted and processed securely.
+                            </div>
+</div>
+</main>
+<footer class="mt-8 flex justify-center text-slate-400 dark:text-slate-500 text-xs font-medium uppercase tracking-widest">
+                        Powered by Sparkz Intelligence Engine
+                    </footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>
